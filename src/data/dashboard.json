@@ -1,0 +1,19 @@
+{
+  "categories": [
+    {
+      "id": "cspm-exec",
+      "title": "CSPM Executive Dashboard",
+      "widgets": [
+        { "id": "w1", "name": "Summary", "text": "Short summary for CSPM." },
+        { "id": "w2", "name": "Top Issues", "text": "Top reported issues in last 24h." }
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security Insights",
+      "widgets": [
+        { "id": "w3", "name": "Vulnerability Count", "text": "Vuln count: 42" }
+      ]
+    }
+  ]
+}
